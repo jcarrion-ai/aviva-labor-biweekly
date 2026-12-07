@@ -1,0 +1,13 @@
+period_start,period_end,pay_date,property_code,property_name,wgnum,submission_status,active_hours,ot_hours,ot_pct,employee_count,avg_hours_per_employee
+2026-11-15,2026-11-28,2026-12-04,ABP,Baldwin Park,3,submitted,4955.62,270.94,5.47,100,49.56
+2026-11-15,2026-11-28,2026-12-04,CCH,Country Club Heights,13,submitted,4400.94,39.74,0.90,111,39.65
+2026-11-15,2026-11-28,2026-12-04,GLN,Glendale,10,submitted,1847.09,46.27,2.51,38,48.61
+2026-11-15,2026-11-28,2026-12-04,AGB,Granbury,5,submitted,2579.71,65.01,2.52,44,58.63
+2026-11-15,2026-11-28,2026-12-04,HIL,Hills,4,submitted,3953.85,115.00,2.91,79,50.05
+2026-11-15,2026-11-28,2026-12-04,MAY,Maybelle Carter,21,submitted,3876.21,227.95,5.88,86,45.07
+2026-11-15,2026-11-28,2026-12-04,MER,Merrillville,6,submitted,3163.62,128.90,4.07,55,57.52
+2026-11-15,2026-11-28,2026-12-04,PSL,Port St. Lucie,7,submitted,3048.96,57.20,1.88,62,49.18
+2026-11-15,2026-11-28,2026-12-04,RVB,Riverbend,9,submitted,3897.35,245.44,6.30,86,45.32
+2026-11-15,2026-11-28,2026-12-04,VAL,Valparaiso,11,submitted,3508.95,123.51,3.52,78,44.99
+2026-11-15,2026-11-28,2026-12-04,AWH,West Hartford,12,submitted,4236.18,101.93,2.41,88,48.14
+2026-11-15,2026-11-28,2026-12-04,WDL,Woodlands,25,submitted,5237.49,162.52,3.10,107,48.95
